@@ -1,0 +1,83 @@
+hi this is our new runbook you have understood my previous script now we go to a new oune we will have the same architecture first and foremost here is the new runbooks analyze it (C:\Users\Mark Castro\Documents\CANF_OMERS_RunBook\project_information\CANF_OMERS_RunBook.docx)
+
+based on the runbooks i gues the first step is the navigate the site  (C:\Users\Mark Castro\Documents\CANF_OMERS_RunBook\project_information\mainpage.png) here is a screen shot of the first  page 
+here is the sample of the site (C:\Users\Mark Castro\Documents\CANF_OMERS_RunBook\project_information\samplehtml of the site.txt)
+the first thing is to handle the cookie burner
+*(<div id="consent_blackbar" data-testid="cookies-notification" lang="en">
+            <style>
+                .ta-hide {
+                    visibility: hidden !important;
+                    opacity: 0 !important;
+                    transition: opacity 300ms ease-in, visibility 0s ease-in 300ms;
+                }
+                .ta-display-hide {
+                    display: none !important;
+                }
+                .ta-show {
+                    visibility: visible !important;
+                    opacity: 1 !important;
+                }
+            </style>
+            <style>@font-face{      font-family:"Sons-Regular";      src:url(https://consent.trustarc.com/get?name=Sons-Regular.otf) format("opentype");}@font-face{      font-family:"Sons-Semibold";      src:url(https://consent.trustarc.com/get?name=Sons-Semibold.otf) format("opentype");}  #truste-repop-msg element     #truste-repop-msg {     display:none;   }  #truste-consent-track {    border-top: 2px solid #D36816;    padding: 20px 40px;    background-color: #fff;    direction:ltr;  }  #truste-consent-content {    display: flex;    align-items: center;    justify-content: center;  }      #truste-consent-text {    color: #3A3A3A;    font-size: 14px;    /*margin: 0px 0px 10px 0px;*/    margin: 0;    font-family: "Sons-Regular", sans-serif !important;    font-size: 16px;    line-height: 1.5;    width: 100%;  }      #truste-consent-button, #truste-consent-required {    background: #fff;    color: #000;    font-size: 19px;    padding: 0 15px;    border: 1.5px solid #003A70;    border-radius: 5px;    cursor: pointer;    font-family: "Sons-Semibold", Calibri, sans-serif !important;    /*text-transform: uppercase;*/    font-weight: bold;    margin-right:15px;    white-space: nowrap;    letter-spacing: 0;    min-width:200px;    min-height: 48px;    width: 200px;  }  #truste-consent-required {    background: transparent;    color: #000;    border: 1.5px solid #000;}      #truste-show-consent {    background: transparent;    color: #000;    font-size: 18px;    padding: 0 15px;    border: 1.5px solid #003A70;    border-radius: 5px;    cursor: pointer;    font-family: "Sons-Semibold", sans-serif !important;    /*text-transform: uppercase;*/    font-weight: bold;    margin-right:15px;    white-space: nowrap;    letter-spacing: 0;    min-width:200px;    min-height: 48px;    width: 200px;  }  #truste-consent-button:hover,   #truste-consent-required:hover,  #truste-show-consent:hover {    /*background: #b15006;  */    background: #000;      border: 1.5px solid #000;    color: #fff;  }      #truste-privacy-button {    color: #000;    text-decoration: underline;    font-family: "Sons-Regular", sans-serif !important;    font-size:16px;  }  #truste-privacy-button:hover {    color: #003a70;    text-decoration: none;  }     .truste-messageColumn {    font-family: "Sons-Regular", sans-serif  !important;    font-size: 14px;    color: #3A3A3A;    margin: 15px 0px 15px 0px;    float: left;  }    .truste-buttonsColumn {    /*float: right;*/    float: none;    /*margin: 10px 0px 0px 0px;*/    display: flex;    justify-content: flex-end;    font-size: 15px;    font-family: "Sons-Semibold", sans-serif;    min-width: 690px;  }  /*#truste-show-consent {    margin: 0 20px;  }*/#truste-consent-buttons button {	text-transform: lowercase;}#truste-consent-buttons button:first-letter {	text-transform: uppercase;} /* MOBILE/TABLET ONLY */ @media screen and (min-width: 1px) and (max-width: 1199px) {  #truste-consent-content {      flex-direction: column;      justify-content: center;      align-items: flex-start;  }  .truste-buttonsColumn {        min-width: auto!important;        margin-top: 20px;  } } @media screen and (min-width: 1px) and (max-width: 767px) {    #truste-consent-buttons {        flex-direction: column;        width: 100%;    }    #truste-show-consent,    #truste-consent-button,     #truste-consent-required {      width: 100%;  }  #truste-consent-required {      margin: 15px 0;  } } @media screen and (min-width: 1px) and (max-width: 425px) {    #truste-consent-track {        padding: 15px 20px;  } }</style><div id="truste-consent-track" style="display:block; position:fixed; left:0; bottom:0; right: 0; z-index:999999;" class="ta-show ta-display-block">  <div id="truste-consent-content" style="overflow: hidden;">    <div id="truste-consent-text" class="truste-messageColumn">This site uses cookies and related technologies, as described in&nbsp;our&nbsp;<a href="https://www.omers.com/privacy" target="_blank" id="truste-privacy-button" style="cursor:pointer;" class="truste-cookie-link">privacy&nbsp;statement</a>, for purposes that may include site operation, analytics, enhanced user experience, or advertising. You may choose to consent to our use of these technologies, or manage your own preferences.</div>    <div id="truste-consent-buttons" class="truste-buttonsColumn">      <span id="truste-repop-msg" style="padding: 7px 10px; background: #F9EDBE; border:1px solid #F0C36D; margin: 11px 0px 13px; line-height: 16px;color: #AF7501; display:none;"></span>      <button id="truste-show-consent" aria-haspopup="dialog">Cookie Preferences</button>      <button id="truste-consent-required">Decline All</button>      <button id="truste-consent-button">Accept All</button>    </div>  </div></div></div>))
+
+
+            we are supposed to select (Accept All)(<button id="truste-consent-button">Accept All</button>)
+
+            then we need to proceed to the next (in the (<main class="content-container" id="main-layout">)we the ruporst are groupd in years   so we )
+so based on the config we will look for the year () look for the anual report not mid year report 
+lets see like 2024 has an anual report  (<div class="container-fluid"><div class="row"><div class="col-sm"><h3 style="text-align: left;"><span id="Downloadthe2024AnnualReport"></span>Download the 2024 Annual Report</h3></div></div><div class="row   stretch-card" data-testid="multi-item-container-row"><div class="col-sm-12 download-box pt-4"><div class="row"><div class="col-sm-12 col-md-8"><div class="row h-80 justify-content-center"><div class="col-1 my-auto pb-4 icon-container"><img src="/icons/icon-pdf.svg" alt="File icon" class="download-icon"></div><div class="col-11 my-auto pb-4 text-center text-md-left"><span class="align-middle"><span class="file-name">2024 Annual Report</span> <span class="file-extension">.pdf</span> <br></span></div></div></div><div class="col-sm-12 col-md-4"><div class="row h-100"><div class="col my-auto pb-4"><span class="download-link-helper "><a href="//downloads.ctfassets.net/iifcbkds7nke/2ign1jtOjM61MIjilFQBWw/666fff978559befebb09d963218d07a8/OMERS_2024_Annual_Report_FINAL-ua.pdf" download="" target="_blank" rel="noopener noreferrer">Download</a><br><span class="file-size">(28.6 MB)</span></span></div></div></div></div></div><div class="col-sm-12 download-box pt-4"><div class="row"><div class="col-sm-12 col-md-8"><div class="row h-80 justify-content-center"><div class="col-1 my-auto pb-4 icon-container"><img src="/icons/icon-pdf.svg" alt="File icon" class="download-icon"></div><div class="col-11 my-auto pb-4 text-center text-md-left"><span class="align-middle"><span class="file-name">2024 Annual Report Highlights</span> <span class="file-extension">.pdf</span> <br></span></div></div></div><div class="col-sm-12 col-md-4"><div class="row h-100"><div class="col my-auto pb-4"><span class="download-link-helper download-border"><a href="//assets.ctfassets.net/iifcbkds7nke/4wJZIwx1OkZ3qdAOh6ULOg/c7911adc93ae5775734ebc198f189854/OMERS_2024_Annual_Report_Highlights_FINAL-ua.pdf" download="" target="_blank" rel="noopener noreferrer">English</a><br><span class="file-size">(3.3 MB)</span></span></div><div class="col my-auto pb-4"><span class="download-link-helper "><a href="//assets.ctfassets.net/iifcbkds7nke/6Mh5HwtCxZWmcuoMeEQfre/cd9e9f61385252935ab7a90b9ff58a56/OMERS_2024_Annual_Report_Highlights_FINAL-FN-ua.pdf" download="" target="_blank" rel="noopener noreferrer">Français</a><br><span class="file-size">(3.2 MB)</span></span></div></div></div></div></div></div></div>)
+while 2025 just currently have a midyear report  as you see (C:\Users\Mark Castro\Documents\CANF_OMERS_RunBook\project_information\reports_image.png)
+but it will have by end of year  
+
+so for 2024 we will clik the download button (<div class="col-sm-12 col-md-4"><div class="row h-100"><div class="col my-auto pb-4"><span class="download-link-helper "><a href="//downloads.ctfassets.net/iifcbkds7nke/2ign1jtOjM61MIjilFQBWw/666fff978559befebb09d963218d07a8/OMERS_2024_Annual_Report_FINAL-ua.pdf" download="" target="_blank" rel="noopener noreferrer">Download</a><br><span class="file-size">(28.6 MB)</span></span></div></div></div>)
+for the 2024 year report  which will direct us to a pdf viewer page we will performn the download  
+wich will triger creation of the of the download folder with timestamped subfolders for every run like my (C:\Users\Mark Castro\Documents\CHEF_NOVARTIS)code analyze it well
+
+the first step will be to create a config.py (with the configuration requred for year ans so on  we need it to have all the column headers and sub headedrs like this sample data herre is the data (C:\Users\Mark Castro\Documents\CANF_OMERS_RunBook\project_information\CANF_OMERS_DATA_20250303 - DATA.csv) that i did manualy and is 100 percent corect   i expect my out put to have the exact same headers and sub headers )
+ so the scraper will navigate the site and download the pdf  then we can move to the next  the parser which will be incharge of parsing the pdfs 
+in the pdf   find this table (investments at Fair Value and cost) table we can use plumber and key word search to find the table and extract the necesary values (C:\Users\Mark Castro\Documents\CANF_OMERS_RunBook\project_information\investments table.png)
+(Investments
+A. Investments at Fair Value and Cost
+Investments and investment-related assets and liabilities at fair value and cost by asset class are as follows:
+As at December 31, 2024 2023
+Fair Value Cost Fair Value Cost
+Fixed Income
+Inflation-linked bonds $ 4,718 $ 4,459 $ 3,332 $ 3,187
+Canadian nominal bonds and debentures 11,259 11,028 9,367 9,230
+Non-Canadian nominal bonds and debentures 5,688 5,363 3,823 3,795
+Private debt and mortgages (i) 10,483 10,725 11,520 11,637
+Total Fixed Income 32,148 31,575 28,042 27,849
+Equities
+Public Equities
+Canadian 1,965 1,652 1,613 1,609
+Non-Canadian 21,872 18,664 16,045 15,720
+23,837 20,316 17,658 17,329
+Private Equities (ii) 37,669 26,150 32,672 24,691
+Total Equities 61,506 46,466 50,330 42,020
+Real Assets
+Infrastructure investments 34,407 30,641 30,937 29,575
+Real Estate investments 21,555 21,626 22,586 21,507
+Total Real Assets 55,962 52,267 53,523 51,082
+Short-Term Instruments
+Cash and short-term deposits (iii) 10,364 10,366 18,457 18,477
+Total Investments 159,980 140,674 150,352 139,428
+Investment-Related Assets
+Investment receivables 1,041 1,043 546 546
+Securities purchased under reverse repurchase agreements 523 523 — —
+Deferred, prepaid and other assets 65 65 58 58
+Derivatives 248 178 766 72
+Pending trades 233 233 93 93
+Total Investment-Related Assets 2,110 2,042 1,463 769
+Investment-Related Liabilities
+Investment liabilities (note 4) (18,289) (17,889) (18,870) (19,069)
+Derivatives (1,266) (20) (241) (14)
+Pending trades (489) (489) (243) (243)
+Total Investment-Related Liabilities (20,044) (18,398) (19,354) (19,326)
+Net Investment Assets $ 142,046 $ 124,318 $ 132,461 $ 120,871 ))   yo can see the screen shot of the table  first i would suggest trying to extract the untier table like it is in the screen shot so that you know its structure   be fors extracting the values you have to be smart about this 
+   
+
+   so the file generator will be respinsible for creating the files with the requred data  we will have an output folder with timestamped sub folders for every run and a latest folder  that will always hold the latest files
+
+   we lalso need the logger which will be responsible for creating the logfiles for every run  with timestamped subfolders for every run  so lets get to work 
+
+

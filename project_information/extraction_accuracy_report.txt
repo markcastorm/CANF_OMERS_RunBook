@@ -1,0 +1,242 @@
+========================================================================================================================
+EXTRACTION ACCURACY REPORT
+========================================================================================================================
+
+
+========================================================================================================================
+YEAR: 2023
+========================================================================================================================
+
+CASH                                    
+  Fair Value: [OK]                 | Expected:      18457 | Extracted:      18457
+  Cost:       [OK]                 | Expected:      18477 | Extracted:      18477
+
+DEFERREDANDPREPAIDASSETS                
+  Fair Value: [OK]                 | Expected:         58 | Extracted:         58
+  Cost:       [OK]                 | Expected:         58 | Extracted:         58
+
+DERIVATIVES                             
+  Fair Value: [OK]                 | Expected:        766 | Extracted:        766
+  Cost:       [OK]                 | Expected:         72 | Extracted:         72
+
+DOMESTICEQUITIES                        
+  Fair Value: [OK]                 | Expected:       1613 | Extracted:       1613
+  Cost:       [OK]                 | Expected:       1609 | Extracted:       1609
+
+DOMESTICNOMINALGOVERNMENTBONDS          
+  Fair Value: [OK]                 | Expected:       9367 | Extracted:       9367
+  Cost:       [OK]                 | Expected:       9230 | Extracted:       9230
+
+DOMESTICPRIVATEEQUITY                   
+  Fair Value: [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+  Cost:       [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+
+EQUITIES                                
+  Fair Value: [OK]                 | Expected:      17658 | Extracted:      17658
+  Cost:       [OK]                 | Expected:      17329 | Extracted:      17329
+
+FIXEDINCOME                             
+  Fair Value: [OK]                 | Expected:      28042 | Extracted:      28042
+  Cost:       [OK]                 | Expected:      27849 | Extracted:      27849
+
+FOREIGNEQUITIES                         
+  Fair Value: [OK]                 | Expected:      16045 | Extracted:      16045
+  Cost:       [OK]                 | Expected:      15720 | Extracted:      15720
+
+FOREIGNNOMINALGOVERNMENTBONDS           
+  Fair Value: [OK]                 | Expected:       3823 | Extracted:       3823
+  Cost:       [OK]                 | Expected:       3795 | Extracted:       3795
+
+FOREIGNPRIVATEEQUITY                    
+  Fair Value: [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+  Cost:       [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+
+ILBONDS                                 
+  Fair Value: [OK]                 | Expected:       3332 | Extracted:       3332
+  Cost:       [OK]                 | Expected:       3187 | Extracted:       3187
+
+INFRASTRUCTURE                          
+  Fair Value: [OK]                 | Expected:      30937 | Extracted:      30937
+  Cost:       [OK]                 | Expected:      29575 | Extracted:      29575
+
+INVESTMENTLIABILITIES                   
+  Fair Value: [OK]                 | Expected:     -18870 | Extracted:     -18870
+  Cost:       [OK]                 | Expected:     -19069 | Extracted:     -19069
+
+INVESTMENTRECEIVABLES                   
+  Fair Value: [OK]                 | Expected:        546 | Extracted:        546
+  Cost:       [OK]                 | Expected:        546 | Extracted:        546
+
+LIABILITIESDERIVATIVES                  
+  Fair Value: [OK]                 | Expected:       -241 | Extracted:       -241
+  Cost:       [OK]                 | Expected:        -14 | Extracted:        -14
+
+LIABILITIESPENDINGTRADES                
+  Fair Value: [OK]                 | Expected:       -243 | Extracted:       -243
+  Cost:       [OK]                 | Expected:       -243 | Extracted:       -243
+
+LISTEDANDPRIVATEEQUITIES                
+  Fair Value: [OK]                 | Expected:      50330 | Extracted:      50330
+  Cost:       [OK]                 | Expected:      42020 | Extracted:      42020
+
+NETINVESTMENTASSETS                     
+  Fair Value: [OK]                 | Expected:     132461 | Extracted:     132461
+  Cost:       [OK]                 | Expected:     120871 | Extracted:     120871
+
+PENDINGTRADES                           
+  Fair Value: [OK]                 | Expected:         93 | Extracted:         93
+  Cost:       [OK]                 | Expected:         93 | Extracted:         93
+
+PRIVATEDEBT                             
+  Fair Value: [OK]                 | Expected:      11520 | Extracted:      11520
+  Cost:       [OK]                 | Expected:      11637 | Extracted:      11637
+
+PRIVATEEQUITY                           
+  Fair Value: [OK]                 | Expected:      32672 | Extracted:      32672
+  Cost:       [OK]                 | Expected:      24691 | Extracted:      24691
+
+REALASSETS                              
+  Fair Value: [OK]                 | Expected:      53523 | Extracted:      53523
+  Cost:       [OK]                 | Expected:      51082 | Extracted:      51082
+
+REALESTATE                              
+  Fair Value: [OK]                 | Expected:      22586 | Extracted:      22586
+  Cost:       [OK]                 | Expected:      21507 | Extracted:      21507
+
+TOTAL                                   
+  Fair Value: [OK]                 | Expected:     150352 | Extracted:     150352
+  Cost:       [OK]                 | Expected:     139428 | Extracted:     139428
+
+TOTALINVESTMENTASSETS                   
+  Fair Value: [OK]                 | Expected:       1463 | Extracted:       1463
+  Cost:       [OK]                 | Expected:        769 | Extracted:        769
+
+TOTALINVESTMENTRELATEDLIABILITIES       
+  Fair Value: [OK]                 | Expected:     -19354 | Extracted:     -19354
+  Cost:       [OK]                 | Expected:     -19326 | Extracted:     -19326
+
+
+========================================================================================================================
+YEAR: 2024
+========================================================================================================================
+
+CASH                                    
+  Fair Value: [OK]                 | Expected:      10364 | Extracted:      10364
+  Cost:       [OK]                 | Expected:      10366 | Extracted:      10366
+
+DEFERREDANDPREPAIDASSETS                
+  Fair Value: [OK]                 | Expected:         65 | Extracted:         65
+  Cost:       [OK]                 | Expected:         65 | Extracted:         65
+
+DERIVATIVES                             
+  Fair Value: [OK]                 | Expected:        248 | Extracted:        248
+  Cost:       [OK]                 | Expected:        178 | Extracted:        178
+
+DOMESTICEQUITIES                        
+  Fair Value: [OK]                 | Expected:       1965 | Extracted:       1965
+  Cost:       [OK]                 | Expected:       1652 | Extracted:       1652
+
+DOMESTICNOMINALGOVERNMENTBONDS          
+  Fair Value: [OK]                 | Expected:      11259 | Extracted:      11259
+  Cost:       [OK]                 | Expected:      11028 | Extracted:      11028
+
+DOMESTICPRIVATEEQUITY                   
+  Fair Value: [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+  Cost:       [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+
+EQUITIES                                
+  Fair Value: [OK]                 | Expected:      23837 | Extracted:      23837
+  Cost:       [OK]                 | Expected:      20316 | Extracted:      20316
+
+FIXEDINCOME                             
+  Fair Value: [OK]                 | Expected:      32148 | Extracted:      32148
+  Cost:       [OK]                 | Expected:      31575 | Extracted:      31575
+
+FOREIGNEQUITIES                         
+  Fair Value: [OK]                 | Expected:      21872 | Extracted:      21872
+  Cost:       [OK]                 | Expected:      18664 | Extracted:      18664
+
+FOREIGNNOMINALGOVERNMENTBONDS           
+  Fair Value: [OK]                 | Expected:       5688 | Extracted:       5688
+  Cost:       [OK]                 | Expected:       5363 | Extracted:       5363
+
+FOREIGNPRIVATEEQUITY                    
+  Fair Value: [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+  Cost:       [OK - BOTH NULL]     | Expected:       None | Extracted:       None
+
+ILBONDS                                 
+  Fair Value: [OK]                 | Expected:       4718 | Extracted:       4718
+  Cost:       [OK]                 | Expected:       4459 | Extracted:       4459
+
+INFRASTRUCTURE                          
+  Fair Value: [OK]                 | Expected:      34407 | Extracted:      34407
+  Cost:       [OK]                 | Expected:      30641 | Extracted:      30641
+
+INVESTMENTLIABILITIES                   
+  Fair Value: [OK]                 | Expected:     -18289 | Extracted:     -18289
+  Cost:       [OK]                 | Expected:     -17889 | Extracted:     -17889
+
+INVESTMENTRECEIVABLES                   
+  Fair Value: [OK]                 | Expected:       1041 | Extracted:       1041
+  Cost:       [OK]                 | Expected:       1043 | Extracted:       1043
+
+LIABILITIESDERIVATIVES                  
+  Fair Value: [OK]                 | Expected:      -1266 | Extracted:      -1266
+  Cost:       [OK]                 | Expected:        -20 | Extracted:        -20
+
+LIABILITIESPENDINGTRADES                
+  Fair Value: [OK]                 | Expected:       -489 | Extracted:       -489
+  Cost:       [OK]                 | Expected:       -489 | Extracted:       -489
+
+LISTEDANDPRIVATEEQUITIES                
+  Fair Value: [OK]                 | Expected:      61506 | Extracted:      61506
+  Cost:       [OK]                 | Expected:      46466 | Extracted:      46466
+
+NETINVESTMENTASSETS                     
+  Fair Value: [OK]                 | Expected:     142046 | Extracted:     142046
+  Cost:       [OK]                 | Expected:     124318 | Extracted:     124318
+
+PENDINGTRADES                           
+  Fair Value: [OK]                 | Expected:        233 | Extracted:        233
+  Cost:       [OK]                 | Expected:        233 | Extracted:        233
+
+PRIVATEDEBT                             
+  Fair Value: [OK]                 | Expected:      10483 | Extracted:      10483
+  Cost:       [OK]                 | Expected:      10725 | Extracted:      10725
+
+PRIVATEEQUITY                           
+  Fair Value: [OK]                 | Expected:      37669 | Extracted:      37669
+  Cost:       [OK]                 | Expected:      26150 | Extracted:      26150
+
+REALASSETS                              
+  Fair Value: [OK]                 | Expected:      55962 | Extracted:      55962
+  Cost:       [OK]                 | Expected:      52267 | Extracted:      52267
+
+REALESTATE                              
+  Fair Value: [OK]                 | Expected:      21555 | Extracted:      21555
+  Cost:       [OK]                 | Expected:      21626 | Extracted:      21626
+
+TOTAL                                   
+  Fair Value: [OK]                 | Expected:     159980 | Extracted:     159980
+  Cost:       [OK]                 | Expected:     140674 | Extracted:     140674
+
+TOTALINVESTMENTASSETS                   
+  Fair Value: [OK]                 | Expected:       2110 | Extracted:       2110
+  Cost:       [OK]                 | Expected:       2042 | Extracted:       2042
+
+TOTALINVESTMENTRELATEDLIABILITIES       
+  Fair Value: [OK]                 | Expected:     -20044 | Extracted:     -20044
+  Cost:       [OK]                 | Expected:     -18398 | Extracted:     -18398
+
+
+========================================================================================================================
+SUMMARY
+========================================================================================================================
+Total comparisons:     108
+Matches:               108 (100.0%)
+Mismatches:            0
+Missing in extraction: 0
+Missing in expected:   0
+
+OVERALL ACCURACY: 100.0%
+========================================================================================================================
