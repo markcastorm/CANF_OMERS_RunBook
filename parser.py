@@ -8,7 +8,7 @@ import re
 import pdfplumber
 from config import (
     PDF_ASSET_MAPPINGS, PDF_TABLE_KEYWORDS, PDF_SECTION_TITLE,
-    VALIDATE_REQUIRED_FIELDS, REQUIRED_ASSET_CLASSES
+    PDF_SECTION_PATTERNS, VALIDATE_REQUIRED_FIELDS, REQUIRED_ASSET_CLASSES
 )
 from logger_setup import get_logger
 
@@ -150,25 +150,29 @@ class OMERSParser:
 
         extracted = {}
         current_section = None
-        in_public_equities = False
+        section_flags = {'in_public_equities': False}  # Dynamic flags set by section detection
 
         for line_num, line in enumerate(lines):
-            # Track sections for context-dependent matching
-            if 'Fixed Income' in line and 'Total' not in line:
-                current_section = 'Fixed Income'
-            elif 'Public Equities' in line or ('Equities' in line and 'Total' not in line and 'Private' not in line):
-                # Handles both "Public Equities" (2024) and "Equities" (2023) section headers
-                current_section = 'Public Equities'
-                in_public_equities = True
-            elif 'Private Equit' in line:  # Matches both "Private Equity" (2022) and "Private Equities" (2024)
-                current_section = 'Private Equities'
-                in_public_equities = False
-            elif 'Real Assets' in line and 'Total' not in line:
-                current_section = 'Real Assets'
-            elif 'Investment-Related Assets' in line and 'Total' not in line:
-                current_section = 'Investment-Related Assets'
-            elif 'Investment-Related Liabilities' in line and 'Total' not in line:
-                current_section = 'Investment-Related Liabilities'
+            # Track sections for context-dependent matching (config-driven)
+            for section_name, section_config in PDF_SECTION_PATTERNS.items():
+                # Check if any pattern matches
+                pattern_match = any(pattern in line for pattern in section_config['patterns'])
+
+                # Check if any exclusion disqualifies it
+                exclusion_match = any(exclusion in line for exclusion in section_config.get('exclude', []))
+
+                if pattern_match and not exclusion_match:
+                    current_section = section_name
+
+                    # Set any section-specific flags
+                    if 'flags' in section_config:
+                        section_flags.update(section_config['flags'])
+
+                    logger.debug(f'Entered section: {section_name}')
+                    break
+
+            # Keep backward compatibility with in_public_equities variable
+            in_public_equities = section_flags.get('in_public_equities', False)
 
             # Check for orphan number rows (e.g., Total Public Equity with no label)
             numbers_in_line = self.extract_numbers_from_line(line)

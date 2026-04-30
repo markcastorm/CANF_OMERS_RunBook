@@ -7,8 +7,9 @@ import sys
 from scraper import OMERSScraper
 from parser import OMERSParser
 from file_generator import FileGenerator
+from validator import DataValidator
 from logger_setup import get_logger
-from config import CONTINUE_ON_ERROR
+from config import CONTINUE_ON_ERROR, ENABLE_VALIDATION, VALIDATION_MODE, VALIDATION_RULES
 
 logger = get_logger(__name__)
 
@@ -21,10 +22,12 @@ class RunbookOrchestrator:
         self.scraper = OMERSScraper()
         self.parser = OMERSParser()
         self.generator = FileGenerator()
+        self.validator = DataValidator(VALIDATION_RULES) if ENABLE_VALIDATION else None
 
         self.downloaded_reports = []
         self.parsed_data = {}
         self.generated_files = {}
+        self.validation_results = {}
 
     def run_download_phase(self):
         """
@@ -101,7 +104,44 @@ class RunbookOrchestrator:
             logger.error('No reports successfully parsed')
             return False
 
+        # Run validation if enabled (non-blocking)
+        if ENABLE_VALIDATION:
+            self.run_validation_phase()
+
         return True
+
+    def run_validation_phase(self):
+        """
+        Phase 2.5: Validate extracted data (optional, non-blocking)
+
+        Returns:
+            None (validation results are logged but don't affect workflow)
+        """
+        if not self.validator:
+            return
+
+        logger.info('')
+        logger.info('=' * 80)
+        logger.info('PHASE 2.5: VALIDATE EXTRACTED DATA')
+        logger.info('=' * 80)
+
+        for year, data in self.parsed_data.items():
+            try:
+                result = self.validator.validate(data, year)
+                self.validation_results[year] = result
+
+                if result['passed']:
+                    logger.info(f'{year}: All validation checks passed ✓')
+                else:
+                    if VALIDATION_MODE == 'strict':
+                        logger.error(f'{year}: Validation failed with {len(result["errors"])} errors')
+                    else:
+                        logger.warning(f'{year}: Validation warnings detected (continuing in warn mode)')
+
+            except Exception as e:
+                logger.error(f'Validation error for {year}: {e}', exc_info=True)
+
+        logger.info('Validation phase completed')
 
     def run_generate_phase(self):
         """

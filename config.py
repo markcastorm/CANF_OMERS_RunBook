@@ -11,10 +11,14 @@ from datetime import datetime
 # ============================================================================
 
 # Target year for processing (None = latest year, or specify year like 2024)
-TARGET_YEAR = 2023
+TARGET_YEAR = None
 
 # Process all available years (overrides TARGET_YEAR)
 PROCESS_ALL_YEARS = False
+
+# Enable data validation (context-aware quality checks)
+ENABLE_VALIDATION = True  # Set to False to disable validation
+VALIDATION_MODE = 'warn'  # 'warn' = log warnings but continue, 'strict' = fail on errors
 
 # Use timestamped folders for organization
 USE_TIMESTAMPED_FOLDERS = True
@@ -118,6 +122,41 @@ PDF_SECTION_TITLE = 'Investments at Fair Value and Cost'
 
 # Table structure patterns
 TABLE_HEADERS = ['Fair Value', 'Cost']
+
+# Section detection patterns - determines which section of the table we're in
+# Format: 'Section Name': {
+#     'patterns': [list of strings to match],
+#     'exclude': [list of strings that disqualify the match],
+#     'flags': {flag_name: value} - optional flags to set when entering this section
+# }
+PDF_SECTION_PATTERNS = {
+    'Fixed Income': {
+        'patterns': ['Fixed Income'],
+        'exclude': ['Total'],
+    },
+    'Public Equities': {
+        'patterns': ['Public Equities', 'Public Equity', 'Equities'],  # 2023 uses just "Equities"
+        'exclude': ['Total', 'Private'],
+        'flags': {'in_public_equities': True},
+    },
+    'Private Equities': {
+        'patterns': ['Private Equit'],  # Matches both "Private Equity" and "Private Equities"
+        'exclude': [],
+        'flags': {'in_public_equities': False},
+    },
+    'Real Assets': {
+        'patterns': ['Real Assets'],
+        'exclude': ['Total'],
+    },
+    'Investment-Related Assets': {
+        'patterns': ['Investment-Related Assets'],
+        'exclude': ['Total'],
+    },
+    'Investment-Related Liabilities': {
+        'patterns': ['Investment-Related Liabilities'],
+        'exclude': ['Total'],
+    },
+}
 
 # Asset class names as they appear in the PDF
 PDF_ASSET_MAPPINGS = {
@@ -462,6 +501,63 @@ REQUIRED_ASSET_CLASSES = [
     'EQUITIES', 'PRIVATEEQUITY', 'LISTEDANDPRIVATEEQUITIES', 'INFRASTRUCTURE',
     'REALESTATE', 'REALASSETS', 'CASH', 'TOTAL', 'NETINVESTMENTASSETS'
 ]
+
+# ============================================================================
+# VALIDATION RULES (Context-Aware Quality Checks)
+# ============================================================================
+
+VALIDATION_RULES = {
+    'sum_checks': [
+        {
+            'name': 'Fixed Income Components',
+            'parent': 'FIXEDINCOME',
+            'children': ['ILBONDS', 'DOMESTICNOMINALGOVERNMENTBONDS',
+                        'FOREIGNNOMINALGOVERNMENTBONDS', 'PRIVATEDEBT'],
+            'tolerance': 2.0  # Allow $2M rounding difference
+        },
+        {
+            'name': 'Public Equity Components',
+            'parent': 'EQUITIES',
+            'children': ['DOMESTICEQUITIES', 'FOREIGNEQUITIES'],
+            'tolerance': 1.0
+        },
+        {
+            'name': 'Total Equities',
+            'parent': 'LISTEDANDPRIVATEEQUITIES',
+            'children': ['EQUITIES', 'PRIVATEEQUITY'],
+            'tolerance': 1.0
+        },
+        {
+            'name': 'Real Assets Components',
+            'parent': 'REALASSETS',
+            'children': ['INFRASTRUCTURE', 'REALESTATE'],
+            'tolerance': 1.0
+        },
+    ],
+    'range_checks': [
+        {
+            'name': 'Total Assets Sanity Check',
+            'field': 'TOTAL',
+            'min': 100000,  # OMERS should have >$100B assets
+            'max': 500000,  # and <$500B
+        },
+        {
+            'name': 'Public Equity Percentage',
+            'field': 'EQUITIES',
+            'min_percent': 5,   # Should be at least 5% of total
+            'max_percent': 40,  # Should be at most 40% of total
+            'total_field': 'TOTAL',
+        }
+    ],
+    'ratio_checks': [
+        {
+            'name': 'Domestic vs Foreign Equity Ratio',
+            'field1': 'DOMESTICEQUITIES',
+            'field2': 'FOREIGNEQUITIES',
+            'max_ratio': 20,  # Foreign shouldn't be >20x domestic
+        }
+    ]
+}
 
 # ============================================================================
 # LOGGING SETTINGS
